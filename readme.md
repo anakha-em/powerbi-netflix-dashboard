@@ -36,6 +36,7 @@ The dataset includes fields like title, type, release year, age certification, r
 
 \* Verified fields such as `genre`, `release\_year`, and `title`.
 
+<img width="485" height="724" alt="Screenshot 2025-08-26 204309" src="https://github.com/user-attachments/assets/64727c84-0ca6-47cb-b997-a17825aaddb8" />
 
 
 ---
@@ -116,6 +117,9 @@ The dataset includes fields like title, type, release year, age certification, r
 
 ---
 
+<img width="1323" height="701" alt="Screenshot 2025-09-07 191559" src="https://github.com/user-attachments/assets/b9cca199-57f3-4dcc-9ba4-dd705575d7c8" />
+
+
 
 
 #### ✅ Conclusion
@@ -127,4 +131,5 @@ This project provides an interactive way to analyze Netflix content using Power 
 
 
 ---
+
 
